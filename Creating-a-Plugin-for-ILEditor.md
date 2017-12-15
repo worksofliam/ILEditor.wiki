@@ -1,3 +1,5 @@
+This is not part of the master part. Plugins development is not publicly available yet. You must build the ILEditor `pluginsystem` for plugins to work. You can find `ILEditorPlugin.dll` in there.
+
 ## Plugin information
 
 ILEditor allows basic plugin development to extend the IDE. Plugins are event based - e.g. when the user interacts with parts of the IDE, it triggers a method in your plugin. 
