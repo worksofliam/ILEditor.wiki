@@ -1,4 +1,4 @@
-This is not part of the master part. Plugins development is not publicly available yet. You must build the ILEditor `pluginsystem` for plugins to work. You can find `ILEditorPlugin.dll` in there.
+This is not part of the master branch. Plugin development is not publicly available yet. You must build the ILEditor `pluginsystem` for plugins to work. You can find `ILEditorPlugin.dll` in there.
 
 ## Plugin information
 
