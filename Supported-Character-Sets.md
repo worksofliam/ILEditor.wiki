@@ -33,3 +33,7 @@ Special options for file transfer type (other than ASCII or Binary):
 * `C` - Specify a character set ID
 * `E` - Use EBCDIC mode transfer
 * `F / F1` - EBCDIC Kanji
+
+#### Lines
+
+* http://www-01.ibm.com/support/docview.wss?uid=nas8N1015632
