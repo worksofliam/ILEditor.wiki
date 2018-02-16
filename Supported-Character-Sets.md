@@ -34,6 +34,7 @@ Special options for file transfer type (other than ASCII or Binary):
 * `E` - Use EBCDIC mode transfer
 * `F / F1` - EBCDIC Kanji
 
-#### Lines
+#### Links
 
 * http://www-01.ibm.com/support/docview.wss?uid=nas8N1015632
+* http://www-01.ibm.com/support/docview.wss?uid=nas8N1020984
