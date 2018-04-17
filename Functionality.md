@@ -10,7 +10,7 @@ Below is a list of functionality available in ILEditor.
 
 * **Source Member editing** - Browse, view and edit source members.
 
-* **Stream file editing** - Brown, view and edit stream files within the IFS.
+* **Stream file editing** - Browse, view and edit stream files within the IFS.
 
 * **Outline view for free-format RPG and CL** - View a list of variables, procedures, subroutines available in your code within the outline view.
 
