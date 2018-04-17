@@ -14,8 +14,6 @@ Below is a list of functionality available in ILEditor.
 
 * **Outline view for free-format RPG and CL** - View a list of variables, procedures, subroutines available in your code within the outline view.
 
-* **Fixed-to-free** - ILEditor provides basic functionality to convert your fixed format code to free format. (May not be one-to-one)
-
 * **CL formatting** - Built in formatting for CL commands that go over the record length
 
 * **Multiple system configurations** - Setup multiple systems so can switch between them easily.
