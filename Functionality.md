@@ -16,6 +16,6 @@ Below is a list of functionality available in ILEditor.
 
 * **Multiple system configurations** - Setup multiple systems so can switch between them easily.
 
-* **Task List** - If you mark your code with `//TODO` and `//HACK`, you can see a pleasent clickable list within the IDE. This make it easier to keep on top of your tasks!
+* **Task List** - If you mark your code with `//TODO` and `//HACK`, you can see a pleasant clickable list within the IDE. This make it easier to keep on top of your tasks!
 
 * **Spool File Listing** - View all your spool files with ILEditor.
